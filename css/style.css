@@ -1,0 +1,9 @@
+@charset "utf-8";
+
+body {
+  background-color: #fb9de4;
+}
+
+h1, p {
+  text-align: center;
+}
